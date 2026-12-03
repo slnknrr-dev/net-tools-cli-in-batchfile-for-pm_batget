@@ -301,6 +301,7 @@
 @rem   parseCommandLineArgumentsInCallerFrame(commandLine)
 :.argp.parse
 @set ".argp.src=%~f0"&@set ".argp.name=%~n0"&@set ".argp.cli="
+  @if NOT exist "%~f0" (@for %%E in (.cmd .bat) do @if exist "%~f0%%E" @set ".argp.src=%~f0%%E")
   :.argp.parse.init
 @call "%~dp0..\..\.balib\argp\argp.cmd" :.argp.begin
   @if defined .argp.err (@goto .argp.parse.fail)

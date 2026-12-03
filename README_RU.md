@@ -5,7 +5,7 @@ ifconfig для Windows: просмотр и настройка интерфей
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | net |
 | bin | `ifconfig` |
 | depends | [argp][] [ifname][] |

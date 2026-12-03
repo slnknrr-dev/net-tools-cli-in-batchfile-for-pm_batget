@@ -1,0 +1,2 @@
+ok ifconfig -a shows lo
+ok unknown interface fails

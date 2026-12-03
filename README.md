@@ -5,7 +5,7 @@ ifconfig for Windows: show and configure interfaces by Linux-style names.
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | net |
 | bin | `ifconfig` |
 | depends | [argp][] [ifname][] |
